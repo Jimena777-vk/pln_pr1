@@ -13,8 +13,6 @@ Usage:
     python pln_p1_7462_07_e3.py --help
 """
 
-## Note: copies pln_p1_e3
-
 import argparse
 import html
 import json
@@ -53,7 +51,7 @@ HAS_ALNUM_RE = re.compile(r"[a-z0-9]")
 NEGATIONS = {"no", "not", "nor"}
 
 
-def clean_text(text, *params):
+def clean_text(text):
     """
     Clean the raw text of a review.
 
@@ -141,15 +139,6 @@ class AmazonCorpusReader(CategorizedCorpusReader, CorpusReader):
                 tokens.append(tok)
         return tokens
 
-    def _tagged(self, text, remove_stopwords=False):
-        """
-        Taggs each word with its PoS
-
-        """
-        tokens = self._words(text, remove_stopwords)
-        tagged_tokens = nltk.pos_tag(tokens)
-        return tagged_tokens
-
 
     def reviews(self, fileids=None, categories=None):
         """
@@ -193,11 +182,6 @@ class AmazonCorpusReader(CategorizedCorpusReader, CorpusReader):
         for text in self.texts(fileids, categories):
             yield self._words(text, remove_stopwords)
 
-    def tokenized(self, fileids=None, categories=None, remove_stopwords=False):
-        """Yield the list of tokens of each review."""
-        for text in self.texts(fileids, categories):
-            yield self._tagged(text, remove_stopwords)
-        
 
     def describe(self, fileids=None, categories=None):
         """
@@ -275,6 +259,7 @@ class AmazonCorpusReader(CategorizedCorpusReader, CorpusReader):
             "tokens_per_document": round(n_tokens / n_docs, 2) if n_docs else 0,
             "seconds": round(time.time() - start, 2),
         }
+
 
 def main():
     """

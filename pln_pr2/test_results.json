@@ -1,0 +1,1202 @@
+[
+    {
+        "fold": 1,
+        "best_params": {
+            "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+            "ngram_range": [
+                1,
+                2
+            ],
+            "reduction": null
+        },
+        "best_cv_f1_macro": 0.6493048771736674,
+        "test_f1_macro": 0.6603503302070545,
+        "test_accuracy": 0.7782302850796001,
+        "configurations": [
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6493048771736674,
+                "std_f1_macro": 0.006675337974305733,
+                "mean_accuracy": 0.7827455336480608,
+                "rank": 1
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6443707491943679,
+                "std_f1_macro": 0.003098865504885145,
+                "mean_accuracy": 0.7790428584652411,
+                "rank": 2
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6390947053385905,
+                "std_f1_macro": 0.0028168263660510386,
+                "mean_accuracy": 0.7579376099231695,
+                "rank": 3
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6379257479925928,
+                "std_f1_macro": 0.0035796242450010863,
+                "mean_accuracy": 0.7581227436823106,
+                "rank": 4
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6352419334853826,
+                "std_f1_macro": 0.003394036415145114,
+                "mean_accuracy": 0.7409053040821995,
+                "rank": 5
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6332394876472046,
+                "std_f1_macro": 0.00618430994565073,
+                "mean_accuracy": 0.7388688327316486,
+                "rank": 6
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6330416095138696,
+                "std_f1_macro": 0.0009836728388782448,
+                "mean_accuracy": 0.7463667499768581,
+                "rank": 7
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.630864199339936,
+                "std_f1_macro": 0.00920113649214771,
+                "mean_accuracy": 0.7342404887531241,
+                "rank": 8
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.629557399110638,
+                "std_f1_macro": 0.0012427745595148345,
+                "mean_accuracy": 0.7372951957789503,
+                "rank": 9
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6287301584030534,
+                "std_f1_macro": 0.0027338390321035764,
+                "mean_accuracy": 0.7366472276219569,
+                "rank": 10
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.623840262577228,
+                "std_f1_macro": 0.009237955394259372,
+                "mean_accuracy": 0.7330371193187077,
+                "rank": 11
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.623021972263964,
+                "std_f1_macro": 0.009518254423621302,
+                "mean_accuracy": 0.727390539664908,
+                "rank": 12
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6223074241152206,
+                "std_f1_macro": 0.010569915613140505,
+                "mean_accuracy": 0.7228547625659539,
+                "rank": 13
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6194337405344911,
+                "std_f1_macro": 0.008305503665013763,
+                "mean_accuracy": 0.7066555586411182,
+                "rank": 14
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6163441589095147,
+                "std_f1_macro": 0.007509309272656121,
+                "mean_accuracy": 0.7194297880218459,
+                "rank": 15
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6160932677350153,
+                "std_f1_macro": 0.0030297513186047223,
+                "mean_accuracy": 0.7168379153938721,
+                "rank": 16
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6140633004485297,
+                "std_f1_macro": 0.009237037816144726,
+                "mean_accuracy": 0.7235952976025178,
+                "rank": 17
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6119010669927144,
+                "std_f1_macro": 0.008321843512133796,
+                "mean_accuracy": 0.7158196797185967,
+                "rank": 18
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6109271559457058,
+                "std_f1_macro": 0.008416176770784014,
+                "mean_accuracy": 0.717393316671295,
+                "rank": 19
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6082077790875912,
+                "std_f1_macro": 0.006420170479538263,
+                "mean_accuracy": 0.7010089789873183,
+                "rank": 20
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6081664664277772,
+                "std_f1_macro": 0.0065074683352960745,
+                "mean_accuracy": 0.7153568453207443,
+                "rank": 21
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.606745047417741,
+                "std_f1_macro": 0.0149983247347594,
+                "mean_accuracy": 0.7098028325465148,
+                "rank": 22
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6049701617710811,
+                "std_f1_macro": 0.0059537515040048745,
+                "mean_accuracy": 0.7210959918541145,
+                "rank": 23
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6032386765334355,
+                "std_f1_macro": 0.003245990798598035,
+                "mean_accuracy": 0.7131352402110523,
+                "rank": 24
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5964535753738862,
+                "std_f1_macro": 0.014609692818020594,
+                "mean_accuracy": 0.6932333611033972,
+                "rank": 25
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5856278193314263,
+                "std_f1_macro": 0.014757841219342968,
+                "mean_accuracy": 0.6864759788947513,
+                "rank": 26
+            }
+        ]
+    },
+    {
+        "fold": 2,
+        "best_params": {
+            "classifier": "LogisticRegression(max_iter=1000)",
+            "ngram_range": [
+                1,
+                2
+            ],
+            "reduction": null
+        },
+        "best_cv_f1_macro": 0.6506088736479461,
+        "test_f1_macro": 0.6632794468657578,
+        "test_accuracy": 0.7860051832654572,
+        "configurations": [
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6506088736479461,
+                "std_f1_macro": 0.00038337687300776574,
+                "mean_accuracy": 0.78070906229751,
+                "rank": 1
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6502395418001969,
+                "std_f1_macro": 0.0010384667142855084,
+                "mean_accuracy": 0.7805239285383689,
+                "rank": 2
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6406449334901146,
+                "std_f1_macro": 0.005242203195507437,
+                "mean_accuracy": 0.7594186799962973,
+                "rank": 3
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6365481137602069,
+                "std_f1_macro": 0.0016596531546977272,
+                "mean_accuracy": 0.7552531704156253,
+                "rank": 4
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6307186437323608,
+                "std_f1_macro": 0.0015139620326756489,
+                "mean_accuracy": 0.7371100620198092,
+                "rank": 5
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6248517532533953,
+                "std_f1_macro": 0.010887759133414708,
+                "mean_accuracy": 0.7345181893918356,
+                "rank": 6
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6209565086021324,
+                "std_f1_macro": 0.0070667181370783795,
+                "mean_accuracy": 0.7318337498842914,
+                "rank": 7
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6205420666197263,
+                "std_f1_macro": 0.004911441312711013,
+                "mean_accuracy": 0.7274831065444783,
+                "rank": 8
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6200106341102387,
+                "std_f1_macro": 0.0058869901135394755,
+                "mean_accuracy": 0.7293344441358881,
+                "rank": 9
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6183820527936804,
+                "std_f1_macro": 0.005178183545019589,
+                "mean_accuracy": 0.7263723039896325,
+                "rank": 10
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6167949727698604,
+                "std_f1_macro": 0.005213372269592368,
+                "mean_accuracy": 0.7285013422197538,
+                "rank": 11
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6138907111016189,
+                "std_f1_macro": 0.003395089834674844,
+                "mean_accuracy": 0.7163750809960195,
+                "rank": 12
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6136474189060643,
+                "std_f1_macro": 0.0041626265561223565,
+                "mean_accuracy": 0.7212811256132555,
+                "rank": 13
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6128110470720983,
+                "std_f1_macro": 0.0064026982776288766,
+                "mean_accuracy": 0.691104322873276,
+                "rank": 14
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6082605406545776,
+                "std_f1_macro": 0.005452144980966961,
+                "mean_accuracy": 0.709247431269092,
+                "rank": 15
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6073329572954234,
+                "std_f1_macro": 0.008137814523485783,
+                "mean_accuracy": 0.6953623993335185,
+                "rank": 16
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6058145668792919,
+                "std_f1_macro": 0.004269081116463415,
+                "mean_accuracy": 0.7203554568175506,
+                "rank": 17
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.605045822454484,
+                "std_f1_macro": 0.003663723083289481,
+                "mean_accuracy": 0.7091548643895215,
+                "rank": 18
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6039071108673016,
+                "std_f1_macro": 0.0026649056111537907,
+                "mean_accuracy": 0.7123021382949181,
+                "rank": 19
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6003716393903558,
+                "std_f1_macro": 0.012245393691545297,
+                "mean_accuracy": 0.7072109599185411,
+                "rank": 20
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5983204745237272,
+                "std_f1_macro": 0.006185709882330936,
+                "mean_accuracy": 0.698879940757197,
+                "rank": 21
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5952701595494377,
+                "std_f1_macro": 0.004431997591372126,
+                "mean_accuracy": 0.6986948069980561,
+                "rank": 22
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.585891715269038,
+                "std_f1_macro": 0.0028587024619429824,
+                "mean_accuracy": 0.7072109599185411,
+                "rank": 23
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5797509336494763,
+                "std_f1_macro": 0.0036091338190134287,
+                "mean_accuracy": 0.6726835138387485,
+                "rank": 24
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5758626545775728,
+                "std_f1_macro": 0.013129831004752388,
+                "mean_accuracy": 0.6824956030732204,
+                "rank": 25
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5579911301962497,
+                "std_f1_macro": 0.006968485492677277,
+                "mean_accuracy": 0.6478755901138573,
+                "rank": 26
+            }
+        ]
+    },
+    {
+        "fold": 3,
+        "best_params": {
+            "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+            "ngram_range": [
+                1,
+                2
+            ],
+            "reduction": null
+        },
+        "best_cv_f1_macro": 0.6608321599815659,
+        "test_f1_macro": 0.6604787584437295,
+        "test_accuracy": 0.7841140529531568,
+        "configurations": [
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6608321599815659,
+                "std_f1_macro": 0.00761544089031761,
+                "mean_accuracy": 0.7846172760430182,
+                "rank": 1
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6599985087834557,
+                "std_f1_macro": 0.007272480509390732,
+                "mean_accuracy": 0.7844322707776024,
+                "rank": 2
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6464281220899856,
+                "std_f1_macro": 0.0019615713905185156,
+                "mean_accuracy": 0.7649943825113256,
+                "rank": 3
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6447443095184537,
+                "std_f1_macro": 0.0011360700604290542,
+                "mean_accuracy": 0.7602737029419359,
+                "rank": 4
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6409293359652374,
+                "std_f1_macro": 0.0019152925152698377,
+                "mean_accuracy": 0.7419474138916006,
+                "rank": 5
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6322126958247387,
+                "std_f1_macro": 0.006879754020827769,
+                "mean_accuracy": 0.736579562826313,
+                "rank": 6
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6320480821880148,
+                "std_f1_macro": 0.01344881383038599,
+                "mean_accuracy": 0.7359336505689215,
+                "rank": 7
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6303353385623931,
+                "std_f1_macro": 0.006544018829129176,
+                "mean_accuracy": 0.735654793486684,
+                "rank": 8
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6204445563444755,
+                "std_f1_macro": 0.0028605118812346287,
+                "mean_accuracy": 0.7320439142210842,
+                "rank": 9
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6192324086386097,
+                "std_f1_macro": 0.005580904616613284,
+                "mean_accuracy": 0.7328770161372186,
+                "rank": 10
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6191557105065514,
+                "std_f1_macro": 0.0031873363452252948,
+                "mean_accuracy": 0.7252865063136934,
+                "rank": 11
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6190695868033934,
+                "std_f1_macro": 0.009937896243223259,
+                "mean_accuracy": 0.6927066910229093,
+                "rank": 12
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6178769522853013,
+                "std_f1_macro": 0.009986254374114734,
+                "mean_accuracy": 0.7156615039429841,
+                "rank": 13
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6177099387052434,
+                "std_f1_macro": 0.005347310041794918,
+                "mean_accuracy": 0.7163091380162924,
+                "rank": 14
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6176600745162157,
+                "std_f1_macro": 0.006452453493285822,
+                "mean_accuracy": 0.7285268867723059,
+                "rank": 15
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6175747612218535,
+                "std_f1_macro": 0.001776009133759173,
+                "mean_accuracy": 0.72269499346815,
+                "rank": 16
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6117267302978021,
+                "std_f1_macro": 0.0037053577739087126,
+                "mean_accuracy": 0.7231584960333729,
+                "rank": 17
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.6095562057861489,
+                "std_f1_macro": 0.0010063527257907993,
+                "mean_accuracy": 0.7160307949089552,
+                "rank": 18
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": null
+                },
+                "mean_f1_macro": 0.6094206540069504,
+                "std_f1_macro": 0.006608626811178705,
+                "mean_accuracy": 0.6964090835195336,
+                "rank": 19
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "svd"
+                },
+                "mean_f1_macro": 0.6082573666224392,
+                "std_f1_macro": 0.010889711748098194,
+                "mean_accuracy": 0.7080733070065109,
+                "rank": 20
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5998633456630377,
+                "std_f1_macro": 0.0015856931375967582,
+                "mean_accuracy": 0.6972419284482179,
+                "rank": 21
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 300,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.599312591917486,
+                "std_f1_macro": 0.010430690984816766,
+                "mean_accuracy": 0.7018708634978778,
+                "rank": 22
+            },
+            {
+                "params": {
+                    "classifier": "SGDClassifier(loss='log_loss', random_state=42)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5933301624235909,
+                "std_f1_macro": 0.0012111135163361013,
+                "mean_accuracy": 0.7130696313150104,
+                "rank": 23
+            },
+            {
+                "params": {
+                    "classifier": "LogisticRegression(max_iter=1000)",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5922741009437053,
+                "std_f1_macro": 0.005751737892303079,
+                "mean_accuracy": 0.7024247228505994,
+                "rank": 24
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5823207292430781,
+                "std_f1_macro": 0.0038800729215311557,
+                "mean_accuracy": 0.6747506180933659,
+                "rank": 25
+            },
+            {
+                "params": {
+                    "classifier": "MultinomialNB()",
+                    "n_components": 100,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "reduction": "chi2"
+                },
+                "mean_f1_macro": 0.5638767562251744,
+                "std_f1_macro": 0.003978637994364767,
+                "mean_accuracy": 0.649945392736702,
+                "rank": 26
+            }
+        ]
+    }
+]

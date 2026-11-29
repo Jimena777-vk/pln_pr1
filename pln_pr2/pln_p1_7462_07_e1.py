@@ -1,4 +1,6 @@
 """
+Exercise 1: download and prepare the Amazon reviews corpus.
+
 Downloads a review file, labels each review by rating, and saves it as
 a JSON file inside its class folder:
 
@@ -21,10 +23,7 @@ Usage:
     python pln_p1_7462_07_e1.py --data-dir my_folder --dataset test
     python pln_p1_7462_07_e1.py --help
 """
-
-## Note: copies pln_pr1_e1
-
-
+ 
 import argparse
 import gzip
 import json
